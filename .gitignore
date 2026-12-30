@@ -23,7 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
+*.txt
 
 data.txt
 src/.env
 .env
+CopilotEntwurf Benennung.png
+CopilotEntwurf Menüstruktur.txt

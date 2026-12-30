@@ -27,12 +27,15 @@ export function initloginForm(appContainer) {
             <input class="margin-bottom-24" type="password" name="passwort" id="password" placeholder="Passwort"  autocomplete="current-password" required />
             <a class="link-sec invisible" href="#">Passwort vergessen?</a>
             <p class="form-message" role="alert"></p>
+            
             <button class="button-custom1" type="submit">Login</button>
             <button id= "toRegisterButton" class="button-custom2" type="button">Noch keinen Account?</button>
             
           </form>
          </div>
+         
       </main>
+      
       `;
 
   document.getElementById("toRegisterButton").addEventListener("click", () => {
@@ -63,6 +66,24 @@ export function initloginForm(appContainer) {
   });
 }
 
+/*
+export async function checkSession() {
+  const {
+    data: { session },
+    error,
+  } = await supabase.auth.getSession();
+
+  if (error) {
+    console.error("Fehler bei Sessionprüfung: ", error);
+    return;
+  }
+
+  if (session && result) {
+    result.textContent = `Bereits angemeldet als ${session.user.email}`;
+    location.hash = "/loggedIn";
+  }
+}
+*/
 /*
 import { createClient } from "https://esm.sh/@supabase/supabase-js";
 // import { createClient } from "@supabase/supabase-js";
